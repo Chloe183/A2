@@ -1,0 +1,551 @@
+body {
+            background: linear-gradient(135deg, #0c0c0c 0%, #1a1a2e 50%, #16213e 100%);
+            background-attachment: fixed;
+            color: white;
+            margin: 0;
+            padding: 0;
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            overflow-x: hidden;
+            width: 100%;
+            max-width: 100%;
+            box-sizing: border-box;
+            -ms-overflow-style: none;  /* IE and Edge */
+            scrollbar-width: none;     /* Firefox */
+        }
+
+        /* Hide scrollbar for Chrome, Safari and Opera */
+        body::-webkit-scrollbar {
+            display: none;
+        }
+
+        main {
+            padding: 8rem 2rem 4rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+            min-height: 100vh;
+            width: 100%;
+            max-width: 100%;
+            overflow-x: hidden;
+            box-sizing: border-box;
+        }
+
+        footer {
+            background: rgba(0, 0, 0, 0.9);
+            text-align: center;
+            padding: 2rem;
+            border-top: 2px solid rgba(255, 107, 107, 0.3);
+        }
+
+        header {
+            background: transparent;
+            padding: 1rem 0;
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.3);
+            font-family: "Audiowide", sans-serif;
+            font-weight: 400;
+            font-style: normal;
+        }
+
+        h2 {
+            font-family: "Press Start 2P", system-ui;
+            font-weight: 400;
+            font-style: normal;
+        }
+
+        nav {
+            position: fixed;
+            top: 2vw;
+            left: 2vw;
+            right: 2vw;
+            width: 96vw;
+            height: auto;
+            background: rgba(0, 0, 0, 0.95);
+            backdrop-filter: blur(15px);
+            z-index: 1000;
+            border: 3px solid transparent;
+            background-image: 
+                linear-gradient(rgba(0, 0, 0, 0.95), rgba(0, 0, 0, 0.95)),
+                linear-gradient(90deg, #ff6b6b, #4ecdc4, #45b7d1, #96ceb4, #feca57);
+            background-origin: border-box;
+            background-clip: padding-box, border-box;
+            border-radius: 20px;
+            min-height: 70px;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: none;
+            justify-content: center;
+            align-items: center;
+            flex: 0.85;
+        }
+
+        nav li {
+            margin: 0;
+        }
+
+        nav a {
+            display: block;
+            color: white;
+            text-decoration: none;
+            padding: 1rem 2rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .nav-header {
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            padding: 0 2rem;
+            width: 100%;
+        }
+        .nav-logo {
+            height: 48px;
+            width: auto;
+        }
+
+        nav a::before {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: -100%;
+            width: 100%;
+            height: 3px;
+            background: linear-gradient(90deg, #1028ff, #cb4ecd);
+            transition: left 0.3s ease;
+        }
+
+        nav a:hover {
+            color: #c74ecd;
+            transform: translateY(-2px);
+        }
+
+        nav a:hover::before {
+            left: 0;
+        }
+
+        nav a.active {
+            color: #ff6b6b;
+            background: rgba(255, 107, 107, 0.1);
+        }
+
+        section {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            grid-template-rows: auto;
+            grid-auto-rows: auto;
+            gap: 1rem;
+            width: 100%;
+            max-width: 100%;
+            margin: 0;
+            padding: 2rem;
+            overflow-x: hidden;
+            box-sizing: border-box;
+            min-height: 80vh;
+        }
+
+        /* Card 1 styling */
+        #card1 {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: contents;
+        }
+
+        .intro {
+            grid-column: 2 / 12;
+            background: rgba(0, 0, 0, 0.95);
+            backdrop-filter: blur(15px);
+            border-radius: 20px;
+            padding: 3rem;
+            margin: 2rem 0;
+            border: 3px solid transparent;
+            background-image: 
+                linear-gradient(rgba(0, 0, 0, 0.95), rgba(0, 0, 0, 0.95)),
+                linear-gradient(90deg, #ff6b6b, #4ecdc4, #45b7d1, #96ceb4, #feca57);
+            background-origin: border-box;
+            background-clip: padding-box, border-box;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+            color: white;
+        }
+
+        .intro h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1.5rem;
+            color: #4ecdc4;
+            text-align: center;
+            font-family: "Press Start 2P", monospace;
+        }
+
+        .intro p {
+            font-size: 1.2rem;
+            line-height: 1.8;
+            text-align: justify;
+            margin-bottom: 1.5rem;
+            font-family: "Audiowide", sans-serif;
+            font-weight: 400;
+            font-style: normal;
+        }
+
+        /* PA1 Image Animations */
+        .pa1-image {
+            grid-column: 1 / 4;
+            width: 100%;
+            max-width: 300px;
+            height: auto;
+            object-fit: contain;
+            justify-self: center;
+            align-self: center;
+            opacity: 0;
+            transform: translateX(-100px);
+            transition: all 1.5s ease-out;
+        }
+
+        .pa1-image.fade-in-right {
+            opacity: 1;
+            transform: translateX(0);
+        }
+
+        .pa1-image.floating {
+            animation: float 3s ease-in-out infinite;
+        }
+
+        /* Typing text animation */
+        .typing-text {
+            grid-column: 5 / 12;
+            align-self: center;
+            font-size: 1.2rem;
+            line-height: 1.8;
+            opacity: 0;
+            padding: 2rem;
+            font-family: "Press Start 2P", system-ui;
+        }
+
+        /* Keyframes for animations */
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0px);
+            }
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+
+        @keyframes blink-cursor {
+            0%, 50% {
+                border-color: #4ecdc4;
+            }
+            51%, 100% {
+                border-color: transparent;
+            }
+        }
+
+        /* Card 2 styling */
+        #card2 {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: contents;
+        }
+
+        /* Card 3 styling */
+        #card3 {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: contents;
+        }
+
+        /* PA2 Image Animations */
+        .pa2-image {
+            grid-column: 10 / 13;
+            width: 100%;
+            max-width: 300px;
+            height: auto;
+            object-fit: contain;
+            justify-self: center;
+            align-self: center;
+            opacity: 0;
+            transform: translateX(100px);
+            transition: all 1.5s ease-out;
+        }
+
+        .pa2-image.fade-in-left {
+            opacity: 1;
+            transform: translateX(0);
+        }
+
+        .pa2-image.floating {
+            animation: float 3s ease-in-out infinite;
+        }
+
+        /* Typing text 2 animation */
+        .typing-text-2 {
+            grid-column: 2 / 9;
+            align-self: center;
+            font-size: 1.2rem;
+            line-height: 1.8;
+            opacity: 0;
+            padding: 2rem;
+            font-family: "Press Start 2P", system-ui;
+        }
+
+        /* Responsive Design - Breakpoint 1: 1024px */
+        @media (max-width: 1024px) {
+            main {
+                padding: 6rem 1.5rem 3rem 1.5rem;
+                max-width: 900px;
+            }
+            
+            .nav-header {
+                padding: 1rem;
+            }
+
+            .nav-logo {
+                height: 40px;
+            }
+            
+            section {
+                padding: 1.5rem 0;
+                gap: 0.8rem;
+                min-height: 70vh;
+            }
+            
+            .intro {
+                grid-column: 1 / 13;
+                padding: 2.5rem;
+                margin: 1.5rem 0;
+            }
+            
+            .intro h2 {
+                font-size: 2.2rem;
+            }
+            
+            .intro p {
+                font-size: 1.1rem;
+            }
+            
+            /* PA1 adjustments */
+            .pa1-image {
+                grid-column: 1 / 5;
+                max-width: 250px;
+            }
+            
+            .typing-text {
+                grid-column: 5 / 13;
+                font-size: 1.1rem;
+                padding: 1.5rem;
+            }
+            
+            /* PA2 adjustments */
+            .typing-text-2 {
+                grid-column: 1 / 9;
+                font-size: 1.1rem;
+                padding: 1.5rem;
+            }
+            
+            .pa2-image {
+                grid-column: 9 / 13;
+                max-width: 250px;
+            }
+        }
+
+        /* Responsive Design - Breakpoint 2: 768px */
+        @media (max-width: 768px) {
+            main {
+                padding: 5rem 1rem 2rem 1rem;
+            }
+            
+            section {
+                gap: 0.5rem;
+                min-height: 60vh;
+            }
+            
+            /* Enable flex ordering for card3 */
+            #card3 {
+                display: flex;
+                flex-direction: column;
+                grid-column: 1 / 13;
+            }
+            
+            .intro {
+                grid-column: 1 / 13;
+                padding: 2rem;
+                margin: 1rem 0;
+            }
+            
+            .intro h2 {
+                font-size: 2rem;
+            }
+            
+            .intro p {
+                font-size: 1rem;
+                line-height: 1.6;
+            }
+            
+            /* Stack PA1 vertically */
+            .pa1-image {
+                grid-column: 3 / 11;
+                max-width: 200px;
+                margin-bottom: 1rem;
+            }
+            
+            .typing-text {
+                grid-column: 1 / 13;
+                font-size: 1rem;
+                padding: 1rem;
+                text-align: center;
+            }
+            
+            /* Stack PA2 vertically - image first, then text */
+            .typing-text-2 {
+                grid-column: 1 / 13;
+                font-size: 1rem;
+                padding: 1rem;
+                text-align: center;
+                order: 2;
+            }
+            
+            .pa2-image {
+                grid-column: 3 / 11;
+                max-width: 200px;
+                margin-top: 1rem;
+                order: 1;
+            }
+
+            nav ul {
+                display: none;
+            }
+
+            .nav-links.active {
+                display: flex;
+            }
+
+            nav.menu-open {
+                border-radius: 0;
+            }
+        }
+
+        /* Responsive Design - Breakpoint 3: 320px */
+        @media (max-width: 320px) {
+            main {
+                padding: 4rem 0.5rem 1.5rem 0.5rem;
+            }
+            
+            nav {
+                top: 1vw;
+                left: 1vw;
+                right: 1vw;
+                width: 98vw;
+                height: auto;
+                min-height: 60px;
+                
+            }
+            
+            .nav-header {
+                padding: 0.5rem;
+                flex-direction: column;
+                gap: 0.5rem;
+                height: 60px;
+            }
+            
+            .nav-logo {
+                height: 35px;
+                position: fixed;
+                left: 1rem;
+                top: 12px;
+            }
+            
+            nav ul {
+                flex-direction: row;
+                gap: 0;
+                display: none;
+            }
+            
+            nav a {
+                padding: 0.5rem 1rem;
+                font-size: 0.9rem;
+            }
+            
+            /* Enable flex ordering for card3 */
+            #card3 {
+                display: flex;
+                flex-direction: column;
+                grid-column: 1 / 13;
+            }
+            
+            section {
+                gap: 0.3rem;
+                min-height: 50vh;
+            }
+            
+            .intro {
+                grid-column: 1 / 13;
+                padding: 1.5rem;
+                margin: 0.5rem 0;
+                border-radius: 15px;
+            }
+            
+            .intro h2 {
+                font-size: 1.8rem;
+                margin-bottom: 1rem;
+            }
+            
+            .intro p {
+                font-size: 0.9rem;
+                line-height: 1.5;
+            }
+            
+            /* Mobile PA1 layout */
+            .pa1-image {
+                grid-column: 2 / 12;
+                max-width: 150px;
+                margin-bottom: 0.5rem;
+            }
+            
+            .typing-text {
+                grid-column: 1 / 13;
+                font-size: 0.9rem;
+                padding: 0.8rem;
+                text-align: center;
+                line-height: 1.5;
+            }
+            
+            /* Mobile PA2 layout - image first, then text */
+            .typing-text-2 {
+                grid-column: 1 / 13;
+                font-size: 0.9rem;
+                padding: 0.8rem;
+                text-align: center;
+                line-height: 1.5;
+                order: 2;
+            }
+            
+            .pa2-image {
+                grid-column: 2 / 12;
+                max-width: 150px;
+                margin-top: 0.5rem;
+                order: 1;
+            }
+
+            nav {
+                min-height: 60px;
+            }
+
+            .nav-header {
+                height: 60px;
+            }
+        }
+
+        /* Add this new rule to ensure all containers respect width */
+        * {
+            box-sizing: border-box;
+            max-width: 100%;
+        }
