@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="keywords" content="HTML, CSS">
+    <title>Home</title>
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="stylesheet" href="styles/styles_index.css">
+    <link rel="stylesheet" href="styles/hamburger.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Audiowide&family=Orbitron:wght@500&family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Scrolling planets -->
+    <div class="planet1"></div>
+    <div class="planet2"></div>
+    
+    <header>
+        <article>
+
+        </article>
+        
+        <nav>
+            <div class="nav-header">
+                <img src="images/Logo metal.png" alt="Logo" class="nav-logo">
+                <button class="hamburger" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="work.html">Work</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section id="grid">
+            <ul class="cards" id="card1">
+                <li>
+                    <img src="images/Logo.png" alt="Logo">
+                    <img src="images/Logo glitch 1.png" alt="Logo1">
+                    <img src="images/Logo glitch 2.png" alt="Logo2">
+                </li>
+            </ul>
+            <ul class="cards" id="card2">
+                <li>
+                    <h1 class="h1-1">Portfolio</h1>
+                    <h1 class="h1-2">Portfolio</h1>
+                    <h1 class="h1-3">Portfolio</h1>
+                </li>
+            </ul>
+        </section>
+    </main>
+    
+    <!-- Ring System -->
+    <div class="ring-system">
+        <div class="ring1"></div>
+        <div class="ring2"></div>
+        <div class="ring3"></div>
+        <div class="sun">EXPLORE</div>
+    </div>
+    
+    <!-- Sun Popup Grid Box -->
+    <div class="sun-popup" id="sunPopup">
+        <button class="close-btn" id="closePopup">&times;</button>
+        <h2>Solar System Explorer</h2>
+        <div class="popup-planets">
+            <a href="index.html" class="planet-link">
+                <img src="images/P1.png" alt="Planet 1" class="popup-planet">
+                <span class="planet-text">HOME</span>
+            </a>
+            <a href="about.html" class="planet-link">
+                <img src="images/P2.png" alt="Planet 2" class="popup-planet">
+                <span class="planet-text">ABOUT</span>
+            </a>
+            <a href="work.html" class="planet-link">
+                <img src="images/P3.png" alt="Planet 3" class="popup-planet">
+                <span class="planet-text">WORK</span>
+            </a>
+        </div>
+    </div>
+</body>
+    <script src="scripts/hamburger.js"></script>
+    <script src="scripts/index.js"></script>
+</body>
+</html>

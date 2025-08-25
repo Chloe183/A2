@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Work</title>
+    <link rel="stylesheet" href="styles/styles_work.css">
+    <link rel="stylesheet" href="styles/hamburger.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Audiowide&family=Orbitron:wght@500&family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+    <link rel="stylesheet" href="styles/styles_index.css">
+    <header>
+        <nav>
+            <div class="nav-header">
+                <img src="images/Logo metal.png" alt="Logo" class="nav-logo">
+                <button class="hamburger" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="work.html">Work</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <!-- Section 1 -->
+        <section id="section1" class="work-section active">
+            <div class="content-frame">
+                <h2>World 1</h2>
+                <div class="thumbnail-container">
+                    <img src="images/Thumpnail1.png" alt="Project 1 Thumbnail" class="project-thumbnail">
+                    <button class="play-button desktop-play" onclick="openPlayPopup('section1')">PLAY</button>
+                </div>
+                <button class="intro-button" onclick="toggleIntroduction('section1')">Show Introduction</button>
+                <p class="project-description" id="description-section1">Chess, a strategy board game, originated in India around 600. Its original name, Chaturanga, was introduced to Europe in the 16th century. The game’s pieces were adapted to European in the styles, based on Indian culture. Changes included changing the Minister/General to Queen, Ratha to rook, and Gaja/Hastin to Bishop. It’s unclear if the rules were altered during its importation to Europe. 
+
+The Perso-Roman wars of 337-361 involved numerous battles between the Roman Empire and the Sassanid Empire, the second Persian Empire. Despite numerous victories, the Romans were ultimately defeated, and the Persians could not win a decisive battle, highlighting the complex dynamics between the two empires. The indecisive outcome of the war, which could be recreated as chess pieces, highlights the complex dynamics between two empires.</p>
+                <button class="play-button mobile-play" onclick="openPlayPopup('section1')">PLAY</button>
+            </div>
+        </section>
+
+        <!-- Section 2 -->
+        <section id="section2" class="work-section">
+            <div class="content-frame">
+                <h2>World 2</h2>
+                <h3 class="project-title">Kitchen-Cooking Instant Noodle</h3>
+                <div class="thumbnail-container">
+                    <img src="images/scene52.jpg" alt="Project 2 Thumbnail" class="project-thumbnail">
+                    <button class="play-button desktop-play" onclick="openPlayPopup('section2')">PLAY</button>
+                </div>
+                <button class="intro-button" onclick="toggleIntroduction('section2')">Show Introduction</button>
+                <p class="project-description" id="description-section2">Our group project is a cooking sound mixed with a bit of humor with
+the main subject being instant noodles. It highlights the importance of
+a meal in nourishing the body, while emphasizing that for the mind, it
+should also be comforting and relaxing.</p>
+                <button class="play-button mobile-play" onclick="openPlayPopup('section2')">PLAY</button>
+            </div>
+        </section>
+
+        <!-- Section 3 -->
+        <section id="section3" class="work-section">
+            <div class="content-frame">
+                <h2>World 3</h2>
+                <div class="thumbnail-container">
+                    <img src="images\Thumpnail2.png" alt="Project 2 Thumbnail" class="project-thumbnail">
+                    <button class="play-button desktop-play" onclick="openPlayPopup('section3')">PLAY</button>
+                </div>
+                <button class="intro-button" onclick="toggleIntroduction('section3')">Show Introduction</button>
+                <p class="project-description" id="description-section3">[Music Festival Name] is a day music festival that brings
+together a diverse range of artists and music genres to
+create a vibrant and unforgettable experience. The festival
+aims to foster a sense of community, promote cultural
+exchange, and celebrate the power of music to inspire and
+unite people.
+[Music Festival Name] is committed to creating a safe,
+inclusive, and sustainable event. We prioritize the well-being
+of our attendees, artists, and staff, and take measures to
+minimize our environmental impact.</p>
+                <button class="play-button mobile-play" onclick="openPlayPopup('section3')">PLAY</button>
+            </div>
+        </section>
+
+        <!-- Navigation Arrows -->
+        <div class="section-nav">
+            <button class="nav-arrow prev-arrow" id="prevArrow">
+                <span>‹</span>
+            </button>
+            <div class="section-indicators">
+                <span class="indicator active" data-section="1"></span>
+                <span class="indicator" data-section="2"></span>
+                <span class="indicator" data-section="3"></span>
+            </div>
+            <button class="nav-arrow next-arrow" id="nextArrow">
+                <span>›</span>
+            </button>
+        </div>
+    </main>
+
+    <!-- World 1 Popup - Chess Icons -->
+    <div class="play-popup" id="popup-section1">
+        <div class="play-popup-content">
+            <button class="close-btn" onclick="closePopup('section1')">&times;</button>
+            <h2>World 1 - Chess Icons</h2>
+            <div class="popup-body">
+                <!-- Icon Gallery -->
+                <div class="icon-gallery">
+                    <button class="gallery-arrow prev-gallery" id="prevIcon1">‹</button>
+                    <div class="icon-container">
+                        <img id="currentIcon1" src="images/roman_icons-01.png" alt="Chess Icon" class="gallery-icon">
+                    </div>
+                    <button class="gallery-arrow next-gallery" id="nextIcon1">›</button>
+                </div>
+                
+                <!-- Icons Overview -->
+                <div class="icons-overview">
+                    <img src="images/Icons.png" alt="All Chess Icons" class="icons-display">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- World 2 Popup - 3D Animation -->
+    <div class="play-popup" id="popup-section2">
+        <div class="play-popup-content">
+            <button class="close-btn" onclick="closePopup('section2')">&times;</button>
+            <h2>World 2 - Kitchen-Cooking Instant Noodle</h2>
+            <div class="popup-body">
+                <!-- Storyboard Gallery -->
+                <h3 class="storyboard-subtitle">Storyboard</h3>
+                <div class="storyboard-gallery">
+                    <button class="gallery-arrow prev-gallery" id="prevStoryboard">‹</button>
+                    <div class="icon-container">
+                        <img id="currentStoryboard" src="images/storyboard1.png" alt="Storyboard" class="gallery-icon">
+                    </div>
+                    <button class="gallery-arrow next-gallery" id="nextStoryboard">›</button>
+                </div>
+                
+                <!-- Scene Gallery -->
+                <h3 class="scene-subtitle">Scene</h3>
+                <div class="scene-gallery">
+                    <button class="gallery-arrow prev-gallery" id="prevScene">‹</button>
+                    <div class="icon-container">
+                        <img id="currentScene" src="images/scene1.jpg" alt="Scene" class="gallery-icon">
+                    </div>
+                    <button class="gallery-arrow next-gallery" id="nextScene">›</button>
+                </div>
+                
+                <!-- Final Work Video -->
+                <h3 class="final-work-subtitle">Final Work</h3>
+                <div class="video-container">
+                    <video controls class="final-work-video" preload="metadata">
+                        <source src="video/noodle.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- World 3 Popup - UI/UX Portfolio -->
+    <div class="play-popup" id="popup-section3">
+        <div class="play-popup-content">
+            <button class="close-btn" onclick="closePopup('section3')">&times;</button>
+            <h2>World 3 - Mystery Melody</h2>
+            <!-- First video -->
+            <h3 class="final-work-subtitle">In Desktop</h3>
+            <div class="video-container">
+                    <video controls class="final-work-video" preload="metadata">
+                        <source src="video/Desktop Record.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+            </div>
+
+            <h3 class="final-work-subtitle">In Phone</h3>
+            <div class="video-container">
+                    <video controls class="final-work-video" preload="metadata">
+                        <source src="video/IOS Record.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scene Popup -->
+    <div class="play-popup" id="scenePopup">
+        <div class="play-popup-content">
+            <button class="close-btn" id="closeScenePopup">&times;</button>
+            <h2 id="scenePopupTitle">Scenes Gallery</h2>
+            <div class="popup-body">
+                <!-- Scene Gallery -->
+                <div class="scene-gallery">
+                    <button class="gallery-arrow prev-gallery" id="prevScenePopup">‹</button>
+                    <div class="icon-container">
+                        <img id="currentScenePopup" src="images/scene1.jpg" alt="Scene Image" class="gallery-icon">
+                    </div>
+                    <button class="gallery-arrow next-gallery" id="nextScenePopup">›</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="scripts/hamburger.js"></script>
+    <script src="scripts/work.js"></script>
+</body>
+</html>
